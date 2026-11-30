@@ -1,35 +1,21 @@
-# Trend digest - 2026-11-29
+# Trend digest - 2026-11-30
 
-Window: last 7 days - 34 articles from 2/4 feeds
+Window: last 7 days - 24 articles from 1/4 feeds
 
-Feeds that failed to load: Tech.eu (HTTP 403)
-
-Note: 24/34 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
+Feeds that failed to load: Tech.eu (HTTP 403), EU-Startups (HTTP 403)
 
 ## Cross-source repeats (2+ different sources)
-- **fusion reactors** - EU-Startups, Sifted
-- **nuclear fusion** - EU-Startups, Sifted
+_Not enough independent sources loaded - no trend signal this window._
 
 ## Watchlist keyword hits
-
-### Hungary (1)
-- [Hungary joins Europe Startup Nations Alliance, strengthening European startup co-operation](https://www.eu-startups.com/2026/11/hungary-joins-europe-startup-nations-alliance-strengthening-european-startup-co-operation/) - EU-Startups
+_None this window._
 
 ## All articles this window
 
-### EU-Startups (10)
-- [Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents](https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/)
-- [Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains](https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/)
-- [Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery](https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/)
-- [Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep](https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/)
-- [Hungary joins Europe Startup Nations Alliance, strengthening European startup co-operation](https://www.eu-startups.com/2026/11/hungary-joins-europe-startup-nations-alliance-strengthening-european-startup-co-operation/)
-- [Munich-based Starforge launches with €6.6 million to mass-produce compact nuclear fusion reactors](https://www.eu-startups.com/2026/11/munich-based-starforge-launches-with-e6-6-million-to-mass-produce-compact-nuclear-fusion-reactors/)
-- [Swiss startup Synature secures €5.48 million to turn animal sounds into actionable biodiversity data using AI](https://www.eu-startups.com/2026/11/swiss-startup-synature-secures-e5-48-million-to-turn-animal-sounds-into-actionable-biodiversity-data-using-ai/)
-- [Warsaw-based WaterSense secures €5.75 million to make sense of Europe’s water using AI and satellite data](https://www.eu-startups.com/2026/11/warsaw-based-watersense-secures-e5-75-million-to-build-and-scale-water-intelligence-infrastructure-across-europe/)
-- [ARK Capture Solutions raises over €5.4 million to scale all-electric CO2 capture from industrial flue gases](https://www.eu-startups.com/2026/11/ark-capture-solutions-raises-over-e5-4-million-to-scale-all-electric-co2-capture-from-industrial-flue-gases/)
-- [Salvia BioElectronics secures €25 million from EIB to tackle resistant migraine with ultra-thin implants](https://www.eu-startups.com/2026/11/eindhovens-salvia-bioelectronics-secures-e25-million-from-eib-to-tackle-resistant-migraine-with-ultra-thin-implants/)
-
 ### Sifted (24)
+- [Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)
+- [Nvidia and AMD back quantum startup Riverlane in $140m Series D](https://sifted.eu/articles/riverlane-series-d-nvidia-amd/)
+- [AI has solved maths' greatest problem. What next?](https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/)
 - [Welcome to venture feudalism](https://sifted.eu/articles/welcome-to-venture-feudalism/)
 - [Can Europe’s neolabs live up to the hype?](https://sifted.eu/articles/europe-neolab-live-up-to-hype/)
 - ['Never say never': US fintech giant Ramp on more European acquisitions](https://sifted.eu/articles/ramp-europe-expansion-interview/)
@@ -51,6 +37,3 @@ Note: 24/34 articles come from Sifted. A single-source window cannot produce a r
 - [Exclusive: Starling veteran to take over as CEO](https://sifted.eu/articles/starling-veteran-to-take-over-as-ceo/)
 - [Who could be Starling’s next CEO?](https://sifted.eu/articles/starlings-next-ceo/)
 - [Cybersecurity startups mapped: 108 companies guarding Europe's digital frontline](https://sifted.eu/articles/cybersecurity-startups-mapped-108-companies-guarding-europes-digital-frontline/)
-- [Defence startup Agon raises $70m backed by Northzone and Lakestar](https://sifted.eu/articles/agon-raise-northzone-lakestar-defence/)
-- [Sign up for the first London tech chess night](https://sifted.eu/articles/sign-up-for-the-first-london-tech-chess-night-brnd/)
-- [Plural’s Sten Tamkivi on its €1bn fund, defence tech and why Europe didn’t miss the AI wave](https://sifted.eu/articles/plural-fund-ai-podcast/)
