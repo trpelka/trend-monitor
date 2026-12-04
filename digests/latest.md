@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-03
+# Trend digest - 2026-12-04
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,12 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds](https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/)
+- [AI rollup Aries Global eyes US acquisitions after $500m raise](https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/)
+- [13 cybersecurity startups to watch, according to VCs](https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/)
+- [The UK growth-stage market, mapped](https://sifted.eu/articles/the-uk-growth-stage-market-mapped/)
+- [Vinted aims to double valuation to €16bn, reports say](https://sifted.eu/articles/vinted-funding-valuation-raise-app/)
+- [Blueprint for growth: A CFO’s lessons on scaling](https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/)
 - [Most European startups will be locked out of the robotics revolution](https://sifted.eu/articles/most-european-startups-will-be-locked-out-of-the-robotics-revolution/)
 - [The Lord of the Rings-inspired startup aiming to use robots to rebuild stone cities](https://sifted.eu/articles/gondor-stone-masonry-robot-rebuild-exclusive/)
 - [What’s next in biotech — and why investors are coming back](https://sifted.eu/articles/whats-next-in-biotech-and-why-investors-are-coming-back/)
@@ -31,9 +37,3 @@ _None this window._
 - [The ‘weird’ vanishing of UK seed investors](https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/)
 - [Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)
 - [Nvidia and AMD back quantum startup Riverlane in $140m Series D](https://sifted.eu/articles/riverlane-series-d-nvidia-amd/)
-- [AI has solved maths' greatest problem. What next?](https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/)
-- [Welcome to venture feudalism](https://sifted.eu/articles/welcome-to-venture-feudalism/)
-- [Can Europe’s neolabs live up to the hype?](https://sifted.eu/articles/europe-neolab-live-up-to-hype/)
-- ['Never say never': US fintech giant Ramp on more European acquisitions](https://sifted.eu/articles/ramp-europe-expansion-interview/)
-- [‘We’re not migration software’: Conduct’s CEO on building an AI operating system for enterprise IT teams](https://sifted.eu/articles/conduct-ceo-on-building-an-ai-operating-system-for-enterprise-it-teams/)
-- [Introducing the Skinner-Shah Award for Journalism](https://sifted.eu/articles/the-skinner-shah-award-for-journalism/)
