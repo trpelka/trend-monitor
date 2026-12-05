@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-04
+# Trend digest - 2026-12-05
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,7 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [Exclusive: VC firm Dawn Capital scraps plans for next fund](https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/)
 - [Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds](https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/)
 - [AI rollup Aries Global eyes US acquisitions after $500m raise](https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/)
 - [13 cybersecurity startups to watch, according to VCs](https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/)
@@ -36,4 +37,3 @@ _None this window._
 - [Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round](https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/)
 - [The ‘weird’ vanishing of UK seed investors](https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/)
 - [Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)
-- [Nvidia and AMD back quantum startup Riverlane in $140m Series D](https://sifted.eu/articles/riverlane-series-d-nvidia-amd/)
