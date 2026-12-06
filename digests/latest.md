@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-05
+# Trend digest - 2026-12-06
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
