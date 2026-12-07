@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-06
+# Trend digest - 2026-12-07
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,13 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [AI startup Viktor raises $100m Series B at $2bn valuation](https://sifted.eu/articles/viktor-ai-startup-funding-round/)
+- [Revolut denies pushing out staff for raising money laundering concerns](https://sifted.eu/articles/revolut-money-laundering-report-denies/)
+- [Defence startup Arondite raises $30m led by HV after securing UK military contracts](https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/)
+- [Introducing Sifted Spinouts](https://sifted.eu/articles/introducing-sifted-spinouts/)
+- [Europe’s EU Inc fiasco is proving its American critics rights](https://sifted.eu/articles/eu-inc-fiasco/)
+- [Cybersecurity: phishes and loads (of money)](https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/)
+- [Exclusive: Early-stage deeptech valuations soar more than 50% this year, report finds](https://sifted.eu/articles/early-stage-deeptech-valuations-soaring-report/)
 - [Exclusive: VC firm Dawn Capital scraps plans for next fund](https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/)
 - [Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds](https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/)
 - [AI rollup Aries Global eyes US acquisitions after $500m raise](https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/)
@@ -30,10 +37,3 @@ _None this window._
 - [Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab](https://sifted.eu/articles/devotion-labs-founding-team/)
 - [UK's AI ambitions collide with mounting safety fears](https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/)
 - [Initiativ raises €4m to give commodity trading its 'Revolut moment'](https://sifted.eu/articles/initiativ-e4m-seed/)
-- [11 early-stage Belgian startups to watch, according to VCs](https://sifted.eu/articles/11-early-stage-belgian-startups-to-watch-according-to-vcs/)
-- [VCs ‘cynical’ about UK’s new defence financing strategy](https://sifted.eu/articles/vc-reaction-uk-government-defence-finance-investment-strategy-cynical/)
-- [Exclusive: Hoxton Ventures cofounders clash in legal dispute](https://sifted.eu/articles/hoxton-ventures-cofounders-legal-dispute/)
-- [Reonic raises €40m Series B to supercharge green energy rollout with AI](https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/)
-- [Exclusive: Atomico, Plural, Thomas Wolf back Sunrise Robotics in $40m round](https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/)
-- [The ‘weird’ vanishing of UK seed investors](https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/)
-- [Exclusive: ARIA contractor in court over 24,000 downloaded files](https://sifted.eu/articles/exclusive-aria-legal-battle/)
