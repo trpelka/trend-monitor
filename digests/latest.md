@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-07
+# Trend digest - 2026-12-08
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,10 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [AI safety startup White Circle raises $60m at $500m valuation](https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/)
+- [‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear](https://sifted.eu/articles/fintechs-new-fundraising-fear/)
+- [The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls](https://sifted.eu/articles/eit-awards-2026-winners-brnd/)
+- [The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups](https://sifted.eu/articles/the-sifted-future-50-2026/)
 - [AI startup Viktor raises $100m Series B at $2bn valuation](https://sifted.eu/articles/viktor-ai-startup-funding-round/)
 - [Revolut denies pushing out staff for raising money laundering concerns](https://sifted.eu/articles/revolut-money-laundering-report-denies/)
 - [Defence startup Arondite raises $30m led by HV after securing UK military contracts](https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/)
@@ -33,7 +37,3 @@ _None this window._
 - [Exclusive: Balderton and Vsquared back Suprema in €25m seed round](https://sifted.eu/articles/suprema-25m-seed-round-balderton/)
 - [Exclusive: Over 70 VC firms vulnerable to email spoofing](https://sifted.eu/articles/vc-firms-email-spoofing/)
 - [The most in-demand startups in Europe, city by city](https://sifted.eu/articles/most-in-demand-startups-2026/)
-- [Planet A shifts focus with new €200m fund — here’s what it’s after](https://sifted.eu/articles/planet-a-second-fund-200m/)
-- [Ex-DeepMind and Meta scientists join Turing Institute veteran's new AI lab](https://sifted.eu/articles/devotion-labs-founding-team/)
-- [UK's AI ambitions collide with mounting safety fears](https://sifted.eu/articles/uk-ai-ambitions-collide-with-mounting-safety-fears/)
-- [Initiativ raises €4m to give commodity trading its 'Revolut moment'](https://sifted.eu/articles/initiativ-e4m-seed/)
