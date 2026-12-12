@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-10
+# Trend digest - 2026-12-12
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,10 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [Graphcore cofounder seeks funds for new AI chip startup — reports](https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/)
+- [Deploying AI agents in practice: guardrails, token spend, and proving value](https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/)
+- [How venture debt is supporting the next generation of healthcare and life sciences success stories](https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/)
+- [The AI-native back office mapped: 134 companies billing the hours](https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/)
 - [UK startups Inherent and Callosum team up on AI-led research](https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/)
 - [Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say](https://sifted.eu/articles/quantumlight-targets-1bn/)
 - [Nscale pauses Anthropic data centre build, drops $1.65bn acquisition](https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/)
@@ -33,7 +37,3 @@ _None this window._
 - [The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups](https://sifted.eu/articles/the-sifted-future-50-2026/)
 - [AI startup Viktor raises $100m Series B at $2bn valuation](https://sifted.eu/articles/viktor-ai-startup-funding-round/)
 - [Revolut denies pushing out staff for raising money laundering concerns](https://sifted.eu/articles/revolut-money-laundering-report-denies/)
-- [Defence startup Arondite raises $30m led by HV after securing UK military contracts](https://sifted.eu/articles/defence-startup-arondite-fundraise-uk-military-contracts/)
-- [Introducing Sifted Spinouts](https://sifted.eu/articles/introducing-sifted-spinouts/)
-- [Europe’s EU Inc fiasco is proving its American critics right](https://sifted.eu/articles/eu-inc-fiasco/)
-- [Cybersecurity: phishes and loads (of money)](https://sifted.eu/articles/cybersecurity-phishes-and-loads-of-money/)
