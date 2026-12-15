@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-13
+# Trend digest - 2026-12-15
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -13,6 +13,11 @@ _None this window._
 ## All articles this window
 
 ### Sifted (24)
+- [Exclusive: Ledger veterans raise $8m round for new cybersecurity startup](https://sifted.eu/articles/exclusive-ledger-execs-raise-8m-round-for-cybersecurity-startup/)
+- [Monzo raises $500m at $9.4bn valuation](https://sifted.eu/articles/monzo-funding-round-500/)
+- [European investors’ generosity should start at home](https://sifted.eu/articles/europe-investing-startups-pension-funds/)
+- [Humanoid startups to watch, according to investors](https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/)
+- [Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?](https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/)
 - [Graphcore cofounder seeks funds for new AI chip startup — reports](https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/)
 - [Deploying AI agents in practice: guardrails, token spend, and proving value](https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/)
 - [How venture debt is supporting the next generation of healthcare and life sciences success stories](https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/)
@@ -32,8 +37,3 @@ _None this window._
 - [12 Days of Siftmas: looking back on Sifted’s 2026 track record](https://sifted.eu/articles/12-days-of-siftmas-2026/)
 - [9 new materials startups to watch, according to VCs](https://sifted.eu/articles/new-materials-startups-to-watch/)
 - [AI safety startup White Circle raises $60m at $500m valuation](https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/)
-- [‘The risk is whether the company reaches the next round at all’: Fintech’s new fundraising fear](https://sifted.eu/articles/fintechs-new-fundraising-fear/)
-- [The 2026 EIT Awards winners taking innovation out of the lab and into clinics, factories and city halls](https://sifted.eu/articles/eit-awards-2026-winners-brnd/)
-- [The Sifted Future 50 Europe: Istanbul-based Grand Games leads ranking of fastest-growing young startups](https://sifted.eu/articles/the-sifted-future-50-2026/)
-- [AI startup Viktor raises $100m Series B at $2bn valuation](https://sifted.eu/articles/viktor-ai-startup-funding-round/)
-- [Revolut denies pushing out staff for raising money laundering concerns](https://sifted.eu/articles/revolut-money-laundering-report-denies/)
