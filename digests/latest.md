@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-16
+# Trend digest - 2026-12-17
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -15,6 +15,10 @@ _Not enough independent sources loaded - no trend signal this window._
 ## All articles this window
 
 ### Sifted (24)
+- [In data: the European hubs that won big in 2026](https://sifted.eu/articles/european-hubs-that-won-in-2026/)
+- [Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows](https://sifted.eu/articles/podcast-2026-highs-and-lows/)
+- [‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn](https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/)
+- [Revolut launches credit cards in the UK](https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/)
 - [SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars](https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/)
 - [Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion](https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/)
 - [The hidden cost of deciding fast: why leaders misread their own pressure](https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/)
@@ -35,7 +39,3 @@ _Not enough independent sources loaded - no trend signal this window._
 - [Graphcore cofounder seeks funds for new AI chip startup — reports](https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/)
 - [Deploying AI agents in practice: guardrails, token spend, and proving value](https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/)
 - [How venture debt is supporting the next generation of healthcare and life sciences success stories](https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/)
-- [The AI-native back office mapped: 134 companies billing the hours](https://sifted.eu/articles/the-ai-native-back-office-mapped-134-companies-billing-the-hours/)
-- [UK startups Inherent and Callosum team up on AI-led research](https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/)
-- [Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say](https://sifted.eu/articles/quantumlight-targets-1bn/)
-- [Nscale pauses Anthropic data centre build, drops $1.65bn acquisition](https://sifted.eu/articles/nscale-pauses-anthropic-data-centre-build-drops-1-65bn-acquisition/)
