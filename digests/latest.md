@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-17
+# Trend digest - 2026-12-18
 
 Window: last 7 days - 24 articles from 1/4 feeds
 
@@ -15,6 +15,9 @@ _Not enough independent sources loaded - no trend signal this window._
 ## All articles this window
 
 ### Sifted (24)
+- [Europe’s most active deeptech investors of 2026](https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/)
+- [The European startups which became unicorns in 2026](https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/)
+- [Burnham pushes AI sovereignty in 10-year plan for UK](https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/)
 - [In data: the European hubs that won big in 2026](https://sifted.eu/articles/european-hubs-that-won-in-2026/)
 - [Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows](https://sifted.eu/articles/podcast-2026-highs-and-lows/)
 - [‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn](https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/)
@@ -36,6 +39,3 @@ _Not enough independent sources loaded - no trend signal this window._
 - [European investors’ generosity should start at home](https://sifted.eu/articles/europe-investing-startups-pension-funds/)
 - [Humanoid startups to watch, according to investors](https://sifted.eu/articles/humanoid-startups-to-watch-according-to-investors/)
 - [Dawn Capital: a SaaSpocalypse victim — or a warning for mid-stage VCs?](https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size/)
-- [Graphcore cofounder seeks funds for new AI chip startup — reports](https://sifted.eu/articles/graphcore-nigel-toon-founder-new-startup/)
-- [Deploying AI agents in practice: guardrails, token spend, and proving value](https://sifted.eu/articles/deploying-ai-agents-in-practice-brnd/)
-- [How venture debt is supporting the next generation of healthcare and life sciences success stories](https://sifted.eu/articles/venture-debt-healthcare-life-sciences-brnd/)
