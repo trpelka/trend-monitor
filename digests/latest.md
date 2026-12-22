@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-21
+# Trend digest - 2026-12-22
 
 Window: last 7 days - 34 articles from 2/4 feeds
 
@@ -7,29 +7,38 @@ Feeds that failed to load: Tech.eu (HTTP 403)
 Note: 24/34 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
 
 ## Cross-source repeats (2+ different sources)
-- **expansion** - EU-Startups, Sifted
+- **quantum systems** - EU-Startups, Sifted
 
 ## Watchlist keyword hits
 
-### expansion (2)
-- [With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion](https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/) - EU-Startups
-- [Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion](https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/) - Sifted
+### Germany (1)
+- [Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’](https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/) - EU-Startups
 
 ## All articles this window
 
 ### EU-Startups (10)
+- [SAP looks to acquire French AI scaleup Pigment following its €233 million Series E](https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/)
+- [Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents](https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/)
+- [OPINION: Europe’s best ideas reach consensus already wounded](https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/)
+- [Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’](https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/)
+- [Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities](https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/)
+- [Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings](https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/)
 - [As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity](https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/)
 - [UK Gov taps DefenceTech startup Valarian to unlock secure military data-sharing with Ukraine](https://www.eu-startups.com/2026/12/uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-with-ukraine/)
 - [Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre](https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/)
 - [OPINION: Token maxxing is the new vanity metric in AI](https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai/)
-- [Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers](https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/)
-- [Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million](https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/)
-- [Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 14 – Dec. 18)](https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-14-dec-18/)
-- [With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion](https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/)
-- [Munich-based DefenceTech startup ATS to be acquired by Australia’s EOS in €50 million deal](https://www.eu-startups.com/2026/12/munich-based-defencetech-startup-ats-to-be-acquired-by-australias-eos-in-e50-million-deal/)
-- [OPINION: Europe’s industrial expertise could give it an edge in physical AI](https://www.eu-startups.com/2026/12/opinion-europes-industrial-expertise-could-give-it-an-edge-in-physical-ai/)
 
 ### Sifted (24)
+- [All the decacorns in Europe: listed](https://sifted.eu/articles/all-the-decacorns-in-europe-listed/)
+- [Building for scale: why treasury infrastructure matters as startups grow](https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/)
+- [Quantum Systems hits $11bn valuation with fresh funding](https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/)
+- [SAP to buy agentic AI platform Pigment in reported $3bn deal](https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/)
+- [The most active investors in European fintech in 2026](https://sifted.eu/articles/fintech-most-active-investors-europe-2026/)
+- [18 fintech startups to watch in 2027, according to VCs](https://sifted.eu/articles/fintech-startups-to-watch-in-2027/)
+- [15 people in European tech who mattered in 2026](https://sifted.eu/articles/people-who-mattered-2026/)
+- [17 AI manufacturing startups to watch, according to VCs](https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/)
+- [The investors behind Europe’s 2026 unicorns](https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns/)
+- [The most active robotics investors in Europe in 2026](https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026/)
 - [Inside Zurich's robotics revolution](https://sifted.eu/articles/inside-zurichs-robotics-revolution/)
 - [European tech policy in 2027: What to expect](https://sifted.eu/articles/european-tech-policy-2027/)
 - [These European scaleups haven’t raised since 2021-22. What are their 2027 plans?](https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/)
@@ -44,13 +53,3 @@ Note: 24/34 articles come from Sifted. A single-source window cannot produce a r
 - [‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn](https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/)
 - [Revolut launches credit cards in the UK](https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/)
 - [The all-women led VC firms in Europe](https://sifted.eu/articles/europe-all-female-led-vc-firms/)
-- [SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars](https://sifted.eu/articles/lore-space-spacex-alum-pre-seed-round/)
-- [Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion](https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-in-fresh-funding-round-as-it-eyes-international-expansion/)
-- [The hidden cost of deciding fast: why leaders misread their own pressure](https://sifted.eu/articles/hidden-cost-of-deciding-fast-brnd/)
-- [The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires](https://sifted.eu/articles/the-2027-burn-list/)
-- [The DeepMind ethos reshaping London's tech scene](https://sifted.eu/articles/deepmind-ethos-alumni-london-startups/)
-- [The corporates that made their first bets on European tech in 2026](https://sifted.eu/articles/the-corporates-that-made-their-first-bets-on-european-tech-in-2026/)
-- [Inside the British Business Bank’s £2.5bn-a-year investment push as it becomes UK tech’s top growth investor](https://sifted.eu/articles/british-business-bank-2026-investments/)
-- [Efficiency over scale: How European AI startups are rethinking sovereignty](https://sifted.eu/articles/european-ai-startups-rethinking-sovereignty-brnd/)
-- [What does the digital euro mean for fintech?](https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fintech/)
-- [The investors getting into Europe's fastest-growing emerging startups](https://sifted.eu/articles/future-50-europe-2026-investors/)
