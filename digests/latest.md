@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-22
+# Trend digest - 2026-12-23
 
 Window: last 7 days - 34 articles from 2/4 feeds
 
@@ -7,28 +7,32 @@ Feeds that failed to load: Tech.eu (HTTP 403)
 Note: 24/34 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
 
 ## Cross-source repeats (2+ different sources)
-- **quantum systems** - EU-Startups, Sifted
+_None this window._
 
 ## Watchlist keyword hits
 
-### Germany (1)
-- [Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’](https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/) - EU-Startups
+### expansion (1)
+- [Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots](https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/) - EU-Startups
 
 ## All articles this window
 
 ### EU-Startups (10)
+- [Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities](https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/)
+- [Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots](https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/)
+- [“We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS](https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas/)
+- [Mistral takes aim at closed AI ecosystems with new scientific research division](https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/)
+- [Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract](https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/)
+- [Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare](https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/)
+- [AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round](https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/)
 - [SAP looks to acquire French AI scaleup Pigment following its €233 million Series E](https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/)
 - [Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents](https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/)
 - [OPINION: Europe’s best ideas reach consensus already wounded](https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/)
-- [Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’](https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/)
-- [Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities](https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/)
-- [Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings](https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/)
-- [As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity](https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/)
-- [UK Gov taps DefenceTech startup Valarian to unlock secure military data-sharing with Ukraine](https://www.eu-startups.com/2026/12/uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-with-ukraine/)
-- [Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre](https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/)
-- [OPINION: Token maxxing is the new vanity metric in AI](https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai/)
 
 ### Sifted (24)
+- [AI companies are raising billions for products few want](https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/)
+- [All the new European funds launched in 2026](https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/)
+- [Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked](https://sifted.eu/articles/fastest-growing-sectors-2026/)
+- [Europe’s 20 largest equity deals of the year](https://sifted.eu/articles/europe-20-largest-equity-deals-2026/)
 - [All the decacorns in Europe: listed](https://sifted.eu/articles/all-the-decacorns-in-europe-listed/)
 - [Building for scale: why treasury infrastructure matters as startups grow](https://sifted.eu/articles/why-treasury-infrastructure-matters-brnd/)
 - [Quantum Systems hits $11bn valuation with fresh funding](https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-with-fresh-funding/)
@@ -49,7 +53,3 @@ Note: 24/34 articles come from Sifted. A single-source window cannot produce a r
 - [Burnham pushes AI sovereignty in 10-year plan for UK](https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/)
 - [In data: the European hubs that won big in 2026](https://sifted.eu/articles/european-hubs-that-won-in-2026/)
 - [All the first-time European VC funds of 2026](https://sifted.eu/articles/first-time-european-vc-funds-2026/)
-- [Was 2026 a good year for European tech? Sifted’s reporters on their highs and lows](https://sifted.eu/articles/podcast-2026-highs-and-lows/)
-- [‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from near-collapse to $2bn unicorn](https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/)
-- [Revolut launches credit cards in the UK](https://sifted.eu/articles/revolut-launches-credit-cards-in-the-uk/)
-- [The all-women led VC firms in Europe](https://sifted.eu/articles/europe-all-female-led-vc-firms/)
