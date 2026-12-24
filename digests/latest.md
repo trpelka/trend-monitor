@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-23
+# Trend digest - 2026-12-24
 
 Window: last 7 days - 34 articles from 2/4 feeds
 
@@ -29,6 +29,8 @@ _None this window._
 - [OPINION: Europe’s best ideas reach consensus already wounded](https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/)
 
 ### Sifted (24)
+- [How did Sifted’s predictions for 2026 go?](https://sifted.eu/articles/european-tech-predictions-for-2026-review/)
+- [12 Days of Siftmas: looking back on Sifted’s 2026 track record](https://sifted.eu/articles/12-days-of-siftmas-2026/)
 - [AI companies are raising billions for products few want](https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/)
 - [All the new European funds launched in 2026](https://sifted.eu/articles/all-the-new-european-funds-launched-in-2026/)
 - [Chips, robots and drones: Europe's breakout tech sectors of 2026, ranked](https://sifted.eu/articles/fastest-growing-sectors-2026/)
@@ -51,5 +53,3 @@ _None this window._
 - [Europe’s most active deeptech investors of 2026](https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/)
 - [The European startups which became unicorns in 2026](https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/)
 - [Burnham pushes AI sovereignty in 10-year plan for UK](https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/)
-- [In data: the European hubs that won big in 2026](https://sifted.eu/articles/european-hubs-that-won-in-2026/)
-- [All the first-time European VC funds of 2026](https://sifted.eu/articles/first-time-european-vc-funds-2026/)
