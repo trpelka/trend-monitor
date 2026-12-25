@@ -1,10 +1,10 @@
-# Trend digest - 2026-12-24
+# Trend digest - 2026-12-25
 
-Window: last 7 days - 34 articles from 2/4 feeds
+Window: last 7 days - 31 articles from 2/4 feeds
 
 Feeds that failed to load: Tech.eu (HTTP 403)
 
-Note: 24/34 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
+Note: 21/31 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
 
 ## Cross-source repeats (2+ different sources)
 _None this window._
@@ -28,7 +28,7 @@ _None this window._
 - [Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents](https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/)
 - [OPINION: Europe’s best ideas reach consensus already wounded](https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/)
 
-### Sifted (24)
+### Sifted (21)
 - [How did Sifted’s predictions for 2026 go?](https://sifted.eu/articles/european-tech-predictions-for-2026-review/)
 - [12 Days of Siftmas: looking back on Sifted’s 2026 track record](https://sifted.eu/articles/12-days-of-siftmas-2026/)
 - [AI companies are raising billions for products few want](https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/)
@@ -50,6 +50,3 @@ _None this window._
 - [These European scaleups haven’t raised since 2021-22. What are their 2027 plans?](https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/)
 - [The real Hope for Britain? Its thriving tech sector](https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/)
 - [Are LPs falling out of love with traditional VC funds?](https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/)
-- [Europe’s most active deeptech investors of 2026](https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/)
-- [The European startups which became unicorns in 2026](https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/)
-- [Burnham pushes AI sovereignty in 10-year plan for UK](https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-year-plan-for-uk/)
