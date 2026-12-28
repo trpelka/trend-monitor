@@ -1,10 +1,10 @@
-# Trend digest - 2026-12-27
+# Trend digest - 2026-12-28
 
-Window: last 7 days - 31 articles from 2/4 feeds
+Window: last 7 days - 26 articles from 2/4 feeds
 
 Feeds that failed to load: Tech.eu (HTTP 403)
 
-Note: 21/31 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
+Note: 16/26 articles come from Sifted. A single-source window cannot produce a real cross-source trend.
 
 ## Cross-source repeats (2+ different sources)
 _None this window._
@@ -17,6 +17,9 @@ _None this window._
 ## All articles this window
 
 ### EU-Startups (10)
+- [OPINION: Customers who love you aren’t proof of product-market fit](https://www.eu-startups.com/2026/12/opinion-customers-who-love-you-arent-proof-of-product-market-fit/)
+- [Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe](https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/)
+- [Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka](https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/)
 - [Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities](https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/)
 - [Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots](https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/)
 - [“We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS](https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas/)
@@ -24,11 +27,8 @@ _None this window._
 - [Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract](https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/)
 - [Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare](https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/)
 - [AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round](https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/)
-- [SAP looks to acquire French AI scaleup Pigment following its €233 million Series E](https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/)
-- [Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents](https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/)
-- [OPINION: Europe’s best ideas reach consensus already wounded](https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/)
 
-### Sifted (21)
+### Sifted (16)
 - [How did Sifted’s predictions for 2026 go?](https://sifted.eu/articles/european-tech-predictions-for-2026-review/)
 - [12 Days of Siftmas: looking back on Sifted’s 2026 track record](https://sifted.eu/articles/12-days-of-siftmas-2026/)
 - [AI companies are raising billions for products few want](https://sifted.eu/articles/ai-companies-are-raising-billions-for-products-nobody-wants/)
@@ -45,8 +45,3 @@ _None this window._
 - [17 AI manufacturing startups to watch, according to VCs](https://sifted.eu/articles/17-ai-manufacturing-startups-to-watch-according-to-vcs/)
 - [The investors behind Europe’s 2026 unicorns](https://sifted.eu/articles/the-investors-behind-europes-2026-unicorns/)
 - [The most active robotics investors in Europe in 2026](https://sifted.eu/articles/the-most-active-robotics-investors-in-europe-in-2026/)
-- [Inside Zurich's robotics revolution](https://sifted.eu/articles/inside-zurichs-robotics-revolution/)
-- [European tech policy in 2027: What to expect](https://sifted.eu/articles/european-tech-policy-2027/)
-- [These European scaleups haven’t raised since 2021-22. What are their 2027 plans?](https://sifted.eu/articles/european-scaleups-havent-raised-since-2021-22-what-are-2027-plans/)
-- [The real Hope for Britain? Its thriving tech sector](https://sifted.eu/articles/the-real-hope-for-britain-its-thriving-tech-sector/)
-- [Are LPs falling out of love with traditional VC funds?](https://sifted.eu/articles/are-lps-falling-out-of-love-with-traditional-vc-funds/)
