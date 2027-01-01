@@ -1,4 +1,4 @@
-# Trend digest - 2026-12-31
+# Trend digest - 2027-01-01
 
 Window: last 7 days - 13 articles from 2/4 feeds
 
@@ -18,13 +18,11 @@ _None this window._
 ### Germany (1)
 - [Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories](https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/) - EU-Startups
 
-### CEE (1)
-- [Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million](https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/) - EU-Startups
-
 ## All articles this window
 
 ### EU-Startups (10)
-- [British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal](https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/)
+- [Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)](https://www.eu-startups.com/2026/12/weekly-funding-round-up-all-of-the-european-startup-funding-rounds-we-tracked-this-week-dec-21-dec-31/)
+- [British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal](https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/)
 - [Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians](https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/)
 - [Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX](https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/)
 - [Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology](https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/)
@@ -33,7 +31,6 @@ _None this window._
 - [“I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright](https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/)
 - [Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories](https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/)
 - [Italy’s Space Factory raises €2.4 million to develop its satellite programme](https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/)
-- [Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million](https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/)
 
 ### Sifted (3)
 - [The funding records broken by European startups in 2026](https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/)
