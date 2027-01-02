@@ -1,10 +1,8 @@
-# Trend digest - 2027-01-01
+# Trend digest - 2027-01-02
 
-Window: last 7 days - 13 articles from 2/4 feeds
+Window: last 7 days - 16 articles from 3/4 feeds
 
-Feeds that failed to load: Tech.eu (HTTP 403)
-
-Note: 10/13 articles come from EU-Startups. A single-source window cannot produce a real cross-source trend.
+Note: 10/16 articles come from EU-Startups. A single-source window cannot produce a real cross-source trend.
 
 ## Cross-source repeats (2+ different sources)
 _None this window._
@@ -36,3 +34,8 @@ _None this window._
 - [The funding records broken by European startups in 2026](https://sifted.eu/articles/the-funding-records-broken-by-european-startups-in-2026/)
 - [Europe’s tech leaders share their New Year’s resolutions for 2027](https://sifted.eu/articles/europes-tech-leaders-share-their-new-years-resolutions-for-2027/)
 - [The most active acquirers of European startups in 2026](https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/)
+
+### Tech.eu (3)
+- [AI predictions for 2027: experts weigh in](https://tech.eu/2026/12/30/ai-predictions-for-2027/)
+- [Fintech 2027 predictions, experts have their say](https://tech.eu/2026/12/29/fintech-2027-predictions/)
+- [European tech weekly recap: Over €348.5M invested across 20+ deals](https://tech.eu/2026/12/28/european-tech-weekly-recap-over-eur18b-invested-across-85-deals/)
